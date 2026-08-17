@@ -1,3 +1,5 @@
+
+
 # Graphify 知识图谱 - 安装与使用文档
 
 > 将任何文件夹转化为可查询的知识图谱，支持 Claude Code、Codex、OpenCode、OpenClaw、Factory Droid
@@ -74,7 +76,7 @@ graphify --help
 /graphify .
 ```
 
-这会在当前目录构建知识图谱。
+这会在当前目录构建知识图谱，并输出到 `graphify-out/` 目录。
 
 ### 指定目录
 
